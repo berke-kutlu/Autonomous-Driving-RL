@@ -7,6 +7,6 @@ checkpoints/
 episodes/
 rl/output.txt
 Depth_Anything_V2/
-
+CLAUDE.md
 # Depth Anything Modelleri ve Diğer Ağırlıklar
 *.pth
